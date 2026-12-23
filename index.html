@@ -1,3 +1,243 @@
-<h1>Este es un sitio web con Github Pages</h1>
-<p>Y fue creado con amor para el Curso de Git y Github de Platzi</p>
-<p><img src="https://i.imgur.com/PfA0M2o.gif" /></p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juan Diego Machado, commercial data analyst</title>
+<meta name="description" content="Data projects by Juan Diego Machado: SQL, dbt, BigQuery, Python and Power BI applied to wholesale and e-commerce sales.">
+<meta property="og:title" content="Juan Diego Machado, commercial data analyst">
+<meta property="og:description" content="I find the customers who quietly stopped ordering. Projects in SQL, dbt, Python and Power BI.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://juandiegomade.github.io/">
+<meta property="og:image" content="https://juandiegomade.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffc931'/%3E%3Cpath d='M5 7v18M10 7v18M15 7v18' stroke='%23123a63' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Archivo;src:url(assets/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light;--ink:#14263a;--soft:#51647a;--blue:#123a63;--link:#0b5cad;--quiet:#ffc931;--line:#d5dee7;--ground:#fff;--wash:#eef3f7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font:400 1.0625rem/1.6 Archivo,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:clamp(16px,4vw,40px)}
+a{color:var(--link);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{line-height:1.12;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.1rem,6vw,4.1rem);font-weight:700;font-stretch:112%;letter-spacing:-.025em;line-height:1.03;max-width:15ch}
+h2{font-size:clamp(1.6rem,3.4vw,2.35rem);font-weight:700;font-stretch:108%;letter-spacing:-.015em}
+h3{font-size:1.35rem;font-weight:650}
+p{margin:0;max-width:66ch}
+.top{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;padding-block:22px}
+.top strong{font-weight:650}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+.intro{display:grid;gap:22px;padding-block:clamp(36px,7vw,76px) clamp(30px,5vw,52px)}
+.intro p{font-size:1.18rem;color:var(--soft);max-width:58ch}
+.book{background:var(--wash);padding-block:clamp(24px,4vw,40px)}
+.ask{display:flex;flex-wrap:wrap;gap:14px 40px;align-items:end;justify-content:space-between;margin-bottom:20px}
+.ask output{display:block;font-size:clamp(1.15rem,2.3vw,1.5rem);font-weight:600;line-height:1.3;max-width:34ch}
+.ask label{display:grid;gap:4px;width:min(100%,320px);font-size:.95rem;color:var(--soft)}
+.ask label b{color:var(--ink);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:28px;margin:0;accent-color:var(--blue);cursor:pointer}
+#chart{min-height:420px}
+#chart svg{display:block;width:100%;overflow:visible}
+#chart text{font-family:inherit;fill:var(--ink);font-variant-numeric:tabular-nums}
+.note{margin-top:16px;font-size:.92rem;color:var(--soft);max-width:80ch}
+section{padding-block:clamp(48px,8vw,92px)}
+section+section{border-top:1px solid var(--line)}
+.lead{display:grid;gap:18px;margin-bottom:30px}
+.result{font-size:1.18rem}
+.shots{display:grid;gap:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:4px 26px}
+.tabs button{font:inherit;color:var(--soft);background:none;border:0;border-bottom:3px solid transparent;padding:8px 0;min-height:44px;cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--ink);font-weight:650;border-color:var(--quiet)}
+.shots a{display:block;border:1px solid var(--line)}
+.cap{font-size:.95rem;color:var(--soft)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:22px 44px;margin-top:34px}
+.how h3{font-size:1.05rem;margin-bottom:6px}
+.links{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:6px}
+.links a{font-weight:600;padding-block:6px}
+.work{display:grid;gap:clamp(44px,6vw,72px);margin-top:38px}
+.item{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px clamp(24px,4vw,56px);align-items:start}
+.item img{border:1px solid var(--line)}
+.item>div{display:grid;gap:12px}
+.tools{color:var(--soft);font-size:.95rem}
+.more{list-style:none;padding:0;margin:26px 0 0}
+.more li{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,5fr);gap:4px 40px;padding-block:16px;border-top:1px solid var(--line)}
+.more a{font-weight:600}
+.about{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,5fr);gap:20px 40px}
+.about div{display:grid;gap:16px}
+dl{display:grid;gap:10px;margin:0}
+dl div{display:grid;grid-template-columns:7.5em 1fr;gap:12px}
+dt{color:var(--soft);font-variant-numeric:tabular-nums}dd{margin:0}
+@media(max-width:720px){.item,.more li,.about{grid-template-columns:minmax(0,1fr)}.item img{order:-1}}
+</style>
+</head>
+<body>
+<header class="wrap top">
+  <strong>Juan Diego Machado</strong>
+  <nav aria-label="Main">
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="https://github.com/juandiegomade">GitHub</a>
+    <a href="https://www.linkedin.com/in/juan-diego-machado-028552221">LinkedIn</a>
+  </nav>
+</header>
+<main>
+<div class="wrap intro">
+  <h1>I find the customers who quietly stopped ordering</h1>
+  <p>I have worked in wholesale and consumer-goods sales since 2021. I use SQL, dbt, Python and Power BI to answer the questions I have about my own accounts.</p>
+</div>
+
+<div class="book"><div class="wrap">
+  <div class="ask">
+    <output id="answer" for="days" aria-live="polite">After 90 days without an order, 9 of 30 accounts have gone quiet. They bought $199,027 over the year.</output>
+    <label for="days"><span>Call an account quiet after <b id="dayval">90 days</b></span>
+    <input id="days" type="range" min="10" max="240" step="1" value="90"></label>
+  </div>
+  <div id="chart"></div>
+  <p class="note">Each mark is a day the account ordered. Yellow is the silence since its last order. This is sample data I generated for a fictional food distributor, taken from the project below.</p>
+</div></div>
+
+<section id="projects"><div class="wrap">
+  <div class="lead">
+    <h2>Wholesale Account Health</h2>
+    <p class="result">Which quiet accounts are worth a call? I ran the same question on two years of real orders from a UK giftware wholesaler, more than a million lines.</p>
+    <p>2,967 of its 5,852 accounts had gone quiet. But 42% of those had only ever ordered once. Leaving them out makes the call list 42% shorter and still covers 87% of the revenue at risk, £2.89 million of £3.30 million.</p>
+    <div class="links">
+      <a href="https://github.com/juandiegomade/wholesale-account-health-dbt">Read the case study and code</a>
+      <a href="https://juandiegomade.github.io/wholesale-account-health-dbt/">Browse the data model</a>
+    </div>
+  </div>
+  <div class="shots">
+    <div class="tabs" role="tablist" aria-label="Dashboard pages">
+      <button role="tab" id="t0" aria-controls="shot" aria-selected="true">Overview</button>
+      <button role="tab" id="t1" aria-controls="shot" aria-selected="false" tabindex="-1">Win-back list</button>
+      <button role="tab" id="t2" aria-controls="shot" aria-selected="false" tabindex="-1">Data quality</button>
+    </div>
+    <div id="shot" role="tabpanel" aria-labelledby="t0">
+      <a id="shotlink" href="assets/wah-overview.webp"><img id="shotimg" src="assets/wah-overview.webp" width="1296" height="715" alt="Power BI overview page: revenue at risk of 3,302,544 pounds, 2,967 dormant accounts, and a chart of when they last ordered"></a>
+    </div>
+    <p class="cap" id="shotcap">The size of the problem, and the month each quiet account last ordered.</p>
+  </div>
+  <div class="how">
+    <div><h3>Nothing disappears</h3><p>Every order line left out of the numbers carries a reason. About a quarter were excluded, mostly because no customer was recorded.</p></div>
+    <div><h3>Checked against a second build</h3><p>I first wrote the logic in Python, then rebuilt it in dbt. An automated test confirms both give the same totals on the sample data.</p></div>
+    <div><h3>Built with</h3><p>BigQuery, dbt, SQL, GitHub Actions and Power BI. More than 100 data tests run on each change.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>More projects</h2>
+  <div class="work">
+    <article class="item">
+      <div>
+        <h3>Do phone calls earn their time?</h3>
+        <p>A company tried selling a new product line by email, by phone, and by email followed by a call. Email plus a call brought in $183.65 per sale, against $97.13 for email and $47.60 for calls alone. I recommended expanding the combination and reviewing call-only selling.</p>
+        <p class="tools">Python, pandas and Matplotlib on 13,926 sales from a case-study dataset</p>
+        <div class="links"><a href="https://github.com/juandiegomade/product_sales/blob/main/report.ipynb">Read the sales method report</a></div>
+      </div>
+      <img src="assets/sales-method.webp" width="976" height="682" loading="lazy" alt="Line chart over six weeks: average revenue per sale is highest for email plus call and rises from about 129 to 228 dollars">
+    </article>
+    <article class="item">
+      <div>
+        <h3>Newer customers spend less on day one</h3>
+        <p>I grouped an online store’s customers by the year they first bought. First-day spending per customer fell from about $2,900 for those who joined in 2016 to under $2,000 for 2024. A quarter of customers brought in 66% of all revenue.</p>
+        <p class="tools">PostgreSQL on a practice retail database</p>
+        <div class="links"><a href="https://github.com/juandiegomade/SQL-SalesAnalysis">See the queries and findings</a></div>
+      </div>
+      <img src="assets/cohorts.webp" width="1067" height="667" loading="lazy" alt="Bar chart of first-purchase revenue per customer by year joined, falling from about 2,900 dollars in 2016 to under 2,000 in 2024">
+    </article>
+    <article class="item">
+      <div>
+        <h3>Churn and product mix for a wholesaler</h3>
+        <p>One Power BI page for a sales manager: which of 89 customers have gone cold, how much each one was worth, and which products carry the revenue. It flags 22 accounts as churned. This was my first version of the idea behind Wholesale Account Health.</p>
+        <p class="tools">BigQuery and Power BI on the Northwind sample database</p>
+        <div class="links"><a href="https://github.com/juandiegomade/revenueoperations">Open the project</a></div>
+      </div>
+      <img src="assets/northwind.webp" width="1617" height="856" loading="lazy" alt="Power BI page with a scatter chart of customers by revenue and days since last order, beside a treemap of revenue by product">
+    </article>
+    <article class="item">
+      <div>
+        <h3>What data jobs ask for and pay</h3>
+        <p>A single-page dashboard of 479,000 job postings from 2024. Pick a job title and a country to see the skills employers list most and the median salary. Python and SQL lead every other skill by a wide margin.</p>
+        <p class="tools">Power BI, Power Query and DAX on public job postings</p>
+        <div class="links"><a href="https://github.com/juandiegomade/Power_BI_Dashboards">Open both versions</a></div>
+      </div>
+      <img src="assets/data-jobs.webp" width="1303" height="725" loading="lazy" alt="Dark Power BI dashboard with job count, median salary, top skills and top paying data jobs">
+    </article>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Smaller and earlier work</h2>
+  <ul class="more">
+    <li><a href="https://github.com/juandiegomade/sales-performance-audit">Sales performance audit</a><p>Python exploration of a year of e-commerce orders. Unfinished: the exploration is done, the SQL analysis and dashboard are not.</p></li>
+    <li><a href="https://github.com/juandiegomade/motosales_sql">Motorcycle parts sales</a><p>SQL that compares wholesale net revenue by product line, month and warehouse, after payment fees.</p></li>
+    <li><a href="https://github.com/juandiegomade/coffee_quality">Coffee quality</a><p>A random forest that predicts whether a coffee will grade as specialty from its tasting scores and origin.</p></li>
+    <li><a href="https://github.com/juandiegomade?tab=repositories">Bootcamp exercises, 2023</a><p>Regression, decision trees, boosting, text processing and web scraping from the 4Geeks data science program.</p></li>
+  </ul>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <h2>About</h2>
+  <div>
+    <p>I am an industrial engineer based in Managua, Nicaragua. My day job is managing wholesale accounts: what they buy, what they sell on, and how many days of stock they hold. That is where most of these questions come from.</p>
+    <p>I speak Spanish and English.</p>
+    <dl>
+      <div><dt>2023 to now</dt><dd>Customer Development Executive, Colgate-Palmolive</dd></div>
+      <div><dt>2021 to 2023</dt><dd>Inside Sales Representative, Lucalza Nicaragua</dd></div>
+      <div><dt>2025</dt><dd>Data Analyst certification, DataCamp</dd></div>
+      <div><dt>2023</dt><dd>Data Science and Machine Learning, 4Geeks Academy</dd></div>
+      <div><dt>2021</dt><dd>Industrial Engineering, Universidad Americana</dd></div>
+    </dl>
+    <p>The best way to reach me is <a href="https://www.linkedin.com/in/juan-diego-machado-028552221">a message on LinkedIn</a>.</p>
+  </div>
+</div></section>
+</main>
+<script>
+const D={"start":"2025-07-01","end":"2026-06-29","span":363,"a":[{"n":"Redstone Tavern","r":14166,"d":[7,17,31,48,61,72,88,95,113,129]},{"n":"Cedar Creek Kitchen","r":29613,"d":[5,12,21,26,30,38,45,49,54,60,69,75,83,91,96,101,110,118,125,132,134,141]},{"n":"Blue Pine Catering","r":27938,"d":[13,17,26,32,37,47,49,58,69,76,84,90,95,101,104,112,116,121,124,132,138,149,156,166]},{"n":"Saltmarsh Seafood Co","r":18257,"d":[1,13,18,31,40,56,68,77,93,107,120,128,141,159,169]},{"n":"Copper Kettle Kitchen","r":16328,"d":[19,30,38,57,72,88,99,122,140,148,161,174]},{"n":"Foxfield Grocers","r":25112,"d":[10,19,28,34,45,53,64,76,85,100,107,115,126,141,147,163,175]},{"n":"Sundance Cantina","r":14417,"d":[16,32,52,66,79,97,108,129,142,161,171,177]},{"n":"Riverbend Bistro","r":37815,"d":[18,22,24,27,31,38,42,45,47,53,56,61,70,76,82,91,95,104,106,116,122,131,135,136,142,150,156,158,161,166,169,172,177]},{"n":"Pinehollow Diner","r":15381,"d":[8,19,34,45,59,73,88,106,122,131,141,155,164,186]},{"n":"Summit Grocers","r":12866,"d":[1,11,25,39,59,75,103,127,153,178,208,240,275,327]},{"n":"Whistlestop Diner","r":19126,"d":[4,9,20,30,39,48,56,73,92,110,137,155,179,210,240,268,296,328]},{"n":"Willowmere Cafe","r":36286,"d":[4,7,15,21,27,32,41,45,54,65,78,87,94,101,110,118,126,136,149,154,163,172,190,208,221,236,252,273,289,307,327,348]},{"n":"Stonecrop Grocers","r":39352,"d":[8,16,30,34,46,55,72,83,88,98,105,117,128,134,144,157,168,181,199,207,219,228,240,247,259,269,283,292,304,309,319,329,335,341,352]},{"n":"Brightwater Grill","r":43314,"d":[15,24,31,36,46,52,60,68,82,94,104,111,122,128,138,147,155,162,168,177,184,194,203,212,219,233,240,248,256,268,276,282,292,303,311,321,330,341,348,355]},{"n":"Harborline Foods","r":32692,"d":[20,31,43,55,65,75,89,103,115,128,140,154,168,189,198,209,222,232,249,260,275,287,296,305,320,334,356]},{"n":"Palmetto Market","r":33998,"d":[16,21,31,44,49,62,77,88,103,116,130,143,155,170,185,194,209,221,233,247,261,281,294,303,308,317,331,345,356]},{"n":"Lakeside Bistro","r":43305,"d":[19,30,41,54,68,80,91,104,116,122,132,136,146,154,164,176,179,189,202,212,223,236,246,263,270,281,292,306,316,320,334,345,356]},{"n":"Thistledown Market","r":46320,"d":[12,18,23,30,45,58,64,72,80,92,106,112,117,124,131,142,150,155,165,176,183,192,198,204,217,229,236,247,257,261,274,284,290,296,313,326,337,348,356]},{"n":"Cobblestone Cafe","r":64412,"d":[9,17,22,28,34,43,47,54,59,64,71,77,85,90,96,102,112,117,121,124,130,133,137,141,146,153,156,161,166,170,177,186,194,201,209,216,221,231,236,240,245,249,259,264,267,272,277,287,291,299,309,317,326,331,339,347,358]},{"n":"Coastal Diner Group","r":76872,"d":[14,19,23,27,32,37,40,45,49,55,62,64,69,74,80,84,90,96,97,104,106,117,121,124,132,135,138,143,151,154,156,161,164,172,182,185,187,192,199,205,211,213,217,226,233,244,252,255,257,260,264,269,274,278,281,289,291,292,296,301,305,308,312,320,322,324,326,333,339,346,352,359]},{"n":"Elm Street Eatery","r":30198,"d":[13,31,49,62,73,87,99,111,122,135,147,160,176,186,197,211,221,234,254,267,282,293,302,315,328,343,360]},{"n":"Magnolia Cafe Co","r":15592,"d":[4,17,32,52,65,83,106,126,146,168,195,238,277,318,360]},{"n":"Sable Ridge Catering","r":39469,"d":[6,16,26,36,47,62,73,83,94,107,120,131,138,147,172,184,206,217,231,241,250,262,272,278,298,304,317,326,347,361]},{"n":"Maple & Vine Bistro","r":32355,"d":[9,21,30,39,49,61,66,78,87,105,115,125,142,159,168,179,189,205,219,230,244,256,270,284,291,308,323,337,351,361]},{"n":"Granite Table Restaurant","r":37258,"d":[15,21,36,47,66,72,80,92,105,109,123,139,156,168,178,194,206,220,234,249,258,269,283,289,300,314,326,334,357,361]},{"n":"Driftwood Kitchen","r":61972,"d":[6,13,23,29,37,38,46,50,58,67,70,71,76,82,85,88,92,97,106,108,113,116,123,126,131,135,141,149,154,161,165,170,176,184,189,194,201,206,210,214,217,223,231,238,246,256,263,271,281,285,286,292,300,308,314,319,329,335,346,352,361]},{"n":"Old Mill Diner","r":55274,"d":[2,8,12,16,20,29,36,47,55,67,77,81,84,89,99,104,108,118,124,134,145,150,158,164,173,184,197,201,209,214,225,233,236,246,258,265,273,275,281,283,294,305,313,327,340,342,354,361]},{"n":"Northgate Deli","r":84700,"d":[5,9,13,17,19,27,34,38,41,49,55,62,69,74,78,84,89,95,99,108,114,117,118,124,127,133,135,138,143,146,150,155,161,164,167,171,176,180,182,188,194,202,203,209,211,216,218,224,228,231,236,242,245,249,257,261,271,275,280,290,293,297,304,309,319,323,325,328,333,341,345,348,356,362]},{"n":"Amber Grove Bakery","r":69401,"d":[0,5,15,19,27,31,34,38,43,47,53,60,69,75,85,93,98,109,111,118,123,128,134,140,147,156,162,165,174,181,182,191,195,202,206,211,216,220,225,231,238,243,248,253,259,264,272,276,283,292,302,307,317,320,326,336,341,347,355,362]},{"n":"Ironwood Steakhouse","r":48104,"d":[17,26,38,43,54,71,80,89,104,111,122,136,155,168,174,189,202,207,219,226,230,238,246,255,266,279,289,295,306,317,325,330,339,350,363]}]};
+const chart=document.getElementById('chart'),range=document.getElementById('days'),NS='http://www.w3.org/2000/svg';
+const el=(p,n,a,t)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;p.append(e);return e};
+const money=n=>'$'+n.toLocaleString('en-US');
+let bands=[],width=0;
+function draw(){
+  const W=chart.clientWidth,small=W<620,L=small?132:190,R=small?0:86,row=small?17:19,top=26,H=top+row*D.a.length+4,x=d=>L+d/D.span*(W-L-R);
+  width=W;chart.textContent='';bands=[];
+  const s=el(chart,'svg',{viewBox:`0 0 ${W} ${H}`,height:H,role:'img','aria-label':'Order history of 30 accounts over one year. Nine accounts stop ordering between November and early January.'});
+  const st=new Date(D.start+'T00:00:00Z');
+  for(let m=0;m<12;m+=small?3:1){const t=new Date(Date.UTC(st.getUTCFullYear(),st.getUTCMonth()+m,1)),X=x((t-st)/864e5);
+    el(s,'line',{x1:X,x2:X,y1:top-6,y2:H,stroke:'#d5dee7'});
+    el(s,'text',{x:X+3,y:12,'font-size':12,style:'fill:#51647a'},t.toLocaleString('en-US',{month:'short',timeZone:'UTC'})+(m===0||t.getUTCMonth()===0?' '+t.getUTCFullYear():''));}
+  if(!small)el(s,'text',{x:W,y:12,'font-size':12,'text-anchor':'end',style:'fill:#51647a'},'Year’s orders');
+  D.a.forEach((a,i)=>{const y=top+i*row,last=a.d[a.d.length-1],gap=D.span-last;
+    const b=el(s,'rect',{x:x(last)+2,y:y+1,width:Math.max(0,x(D.span)-x(last)-2),height:row-2,fill:'#ffc931'});
+    const g=el(s,'text',{x:x(last)+10,y:y+row-5.5,'font-size':12,'font-weight':600},(x(D.span)-x(last)>80)?gap+' days':'');
+    const n=el(s,'text',{x:0,y:y+row-5.5,'font-size':small?11.5:13.5},small?a.n.replace(/ Restaurant| Group| Co$/,''):a.n);
+    el(s,'path',{d:a.d.map(d=>`M${x(d).toFixed(1)} ${y+4}v${row-8}`).join(''),stroke:'#123a63','stroke-width':small?1.2:2});
+    const m=small?null:el(s,'text',{x:W,y:y+row-5.5,'font-size':13,'text-anchor':'end'},money(a.r));
+    bands.push({gap,r:a.r,b,g,n,m});});
+  update();
+}
+function update(){
+  const t=+range.value;let c=0,r=0;
+  bands.forEach(o=>{const q=o.gap>t;if(q){c++;r+=o.r}
+    o.b.style.opacity=q?1:0;o.g.style.opacity=q?1:0;o.n.style.fontWeight=q?700:400;if(o.m)o.m.style.fontWeight=q?700:400});
+  document.getElementById('dayval').textContent=t+' days';
+  document.getElementById('answer').textContent=c?`After ${t} days without an order, ${c} of ${bands.length} accounts ${c===1?'has':'have'} gone quiet. ${c===1?'It':'They'} bought ${money(r)} over the year.`:`No account has gone ${t} days without an order.`;
+}
+range.addEventListener('input',update);
+new ResizeObserver(()=>{if(chart.clientWidth!==width)draw()}).observe(chart);
+draw();document.fonts&&document.fonts.ready.then(draw);
+
+const S=[['wah-overview',1296,715,'Power BI overview page: revenue at risk of 3,302,544 pounds, 2,967 dormant accounts, and a chart of when they last ordered','The size of the problem, and the month each quiet account last ordered.'],
+['wah-winback',1296,722,'Power BI win-back list: 1,716 repeat accounts worth 2,885,858 pounds, sorted by revenue','Who to call first: repeat buyers only, sorted by what they were worth.'],
+['wah-quality',1301,702,'Power BI data quality page: 99.6% of sample order lines kept, and unfilled revenue by product','Shown on the sample data: what was kept, what was excluded and why, and which products shipped short.']];
+const tabs=[...document.querySelectorAll('[role=tab]')],img=document.getElementById('shotimg');
+function pick(i,f){const s=S[i];tabs.forEach((t,j)=>{t.setAttribute('aria-selected',i===j);t.tabIndex=i===j?0:-1});if(f)tabs[i].focus();
+  img.src=`assets/${s[0]}.webp`;img.width=s[1];img.height=s[2];img.alt=s[3];document.getElementById('shotlink').href=img.src;
+  document.getElementById('shotcap').textContent=s[4];document.getElementById('shot').setAttribute('aria-labelledby','t'+i);}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>pick(i));t.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();pick((i+k+3)%3,true)}})});
+</script>
+</body>
+</html>
